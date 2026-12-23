@@ -1,0 +1,3202 @@
+[
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2025",
+    "value": 35.6416587106792,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2024",
+    "value": 36.3710179811644,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2023",
+    "value": 36.7725030223561,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2022",
+    "value": 37.8945266620066,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2021",
+    "value": 38.0924722040717,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2020",
+    "value": 36.9115624066306,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2019",
+    "value": 37.7642333162735,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2018",
+    "value": 38.9777001747097,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2017",
+    "value": 39.129944350895,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2016",
+    "value": 38.811156093921,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2015",
+    "value": 40.0475902161032,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2014",
+    "value": 42.2827157791092,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2013",
+    "value": 43.3938707801605,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2012",
+    "value": 44.6820698165478,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2011",
+    "value": 45.8002054108107,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2010",
+    "value": 45.7066207106778,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2009",
+    "value": 45.1788587231356,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2008",
+    "value": 46.2364191302482,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2007",
+    "value": 46.1852362301075,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2006",
+    "value": 46.8865028592172,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2025",
+    "value": 25.1588063294339,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2024",
+    "value": 25.6229541900267,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2023",
+    "value": 26.7958505063624,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2022",
+    "value": 25.560348825259,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2021",
+    "value": 25.1570468778005,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2020",
+    "value": 25.2353421894561,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2019",
+    "value": 25.5415743169893,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2018",
+    "value": 25.8506477811784,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2017",
+    "value": 25.9754703565139,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2016",
+    "value": 26.1732405694774,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2015",
+    "value": 25.8737038512745,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2014",
+    "value": 25.9859539549736,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2013",
+    "value": 25.8779408891742,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2012",
+    "value": 26.5450401531822,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2011",
+    "value": 26.2795286339924,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2010",
+    "value": 26.0371435344861,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2009",
+    "value": 23.8380974911486,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2008",
+    "value": 26.0432629920287,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2007",
+    "value": 26.4597084438011,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2006",
+    "value": 26.2600466577088,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2025",
+    "value": 34.7988339380982,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2024",
+    "value": 36.1956789537864,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2023",
+    "value": 37.5476547378243,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2022",
+    "value": 43.0521306240802,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2021",
+    "value": 36.3214812457704,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2020",
+    "value": 30.0235803787213,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2019",
+    "value": 33.5743211841578,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2018",
+    "value": 35.3432586054084,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2017",
+    "value": 33.4766949498416,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2016",
+    "value": 32.205164049828,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2015",
+    "value": 32.7565009315894,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2014",
+    "value": 38.5614138325673,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2013",
+    "value": 39.7438543670176,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2012",
+    "value": 43.1950549091774,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2011",
+    "value": 44.9869856015855,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2010",
+    "value": 45.2431946364671,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2009",
+    "value": 42.0128802106709,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2008",
+    "value": 51.6161712058703,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2007",
+    "value": 50.3717168823853,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2006",
+    "value": 50.8913842012469,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2025",
+    "value": 32.0573402366538,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2024",
+    "value": 32.5624789967949,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2023",
+    "value": 32.7344752545444,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2022",
+    "value": 32.7114314313038,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2021",
+    "value": 31.1876357851451,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2020",
+    "value": 32.3694442999707,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2019",
+    "value": 35.8254244102931,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2018",
+    "value": 35.3298750589345,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2017",
+    "value": 34.3958677753768,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2016",
+    "value": 32.4559533476046,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2015",
+    "value": 36.6302017267482,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2014",
+    "value": 39.890323943662,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2013",
+    "value": 39.8869544184046,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2012",
+    "value": 39.2513148623634,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2011",
+    "value": 35.9517175990081,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2010",
+    "value": 35.7845184816841,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2009",
+    "value": 35.8164459796584,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2008",
+    "value": 36.2125516471245,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2007",
+    "value": 35.0653866809882,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2006",
+    "value": 36.1547353084021,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2025",
+    "value": 19.5755332062553,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2024",
+    "value": 19.4537517327028,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2023",
+    "value": 19.9575232630573,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2022",
+    "value": 21.2234793725829,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2021",
+    "value": 20.3165748530524,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2020",
+    "value": 20.1193927811735,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2019",
+    "value": 19.9779055762497,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2018",
+    "value": 19.7385743840512,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2017",
+    "value": 19.9047199031815,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2016",
+    "value": 19.7937250159622,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2015",
+    "value": 19.9230622051822,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2014",
+    "value": 19.8695989889783,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2013",
+    "value": 20.0279432010078,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2012",
+    "value": 20.7992748782776,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2011",
+    "value": 21.8871702738867,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2010",
+    "value": 22.985948966945,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2009",
+    "value": 24.7821508122163,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2008",
+    "value": 26.1869489550822,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2007",
+    "value": 26.2669355504802,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2006",
+    "value": 26.8985528012609,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2025",
+    "value": 16.7769964006735,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2024",
+    "value": 17.2101481972036,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2023",
+    "value": 18.1109847493837,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2022",
+    "value": 15.769153788105,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2021",
+    "value": 16.0877289574672,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2020",
+    "value": 16.272651205236,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2019",
+    "value": 16.907003960354,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2018",
+    "value": 16.725283255726,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2017",
+    "value": 16.7483032647876,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2016",
+    "value": 16.9433572396904,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2015",
+    "value": 17.236441547058,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2014",
+    "value": 17.3416195349368,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2013",
+    "value": 17.5699939241217,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2012",
+    "value": 17.4684347699959,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2011",
+    "value": 17.6800048726048,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2010",
+    "value": 17.5945885002022,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2009",
+    "value": 18.0198241569733,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2008",
+    "value": 18.6335203970131,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2007",
+    "value": 18.8988946301681,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2006",
+    "value": 19.0188918781413,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2025",
+    "value": 22.6402202928573,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2024",
+    "value": 22.7249414086413,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2023",
+    "value": 23.667517226973,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2022",
+    "value": 23.2791441111799,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2021",
+    "value": 22.5572771105288,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2020",
+    "value": 20.9642039077686,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2019",
+    "value": 21.0122984359559,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2018",
+    "value": 20.9865490224579,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2017",
+    "value": 20.7926142437946,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2016",
+    "value": 20.6626457226581,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2015",
+    "value": 20.2895283210976,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2014",
+    "value": 20.1870844682284,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2013",
+    "value": 20.6001539419293,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2012",
+    "value": 20.7948320119101,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2011",
+    "value": 21.2407342221272,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2010",
+    "value": 21.369080166955,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2009",
+    "value": 21.3840948097691,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2008",
+    "value": 23.2117440039014,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2007",
+    "value": 23.4052972949308,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2006",
+    "value": 23.0039063656952,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2025",
+    "value": 25.245138579595,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2024",
+    "value": 25.6379794827026,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2023",
+    "value": 25.3229740167851,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2022",
+    "value": 26.0855513037114,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2021",
+    "value": 25.9539090511005,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2020",
+    "value": 26.0436433872433,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2019",
+    "value": 25.2499524130611,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2018",
+    "value": 25.2413538068182,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2017",
+    "value": 25.405454806575,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2016",
+    "value": 25.685104578574,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2015",
+    "value": 25.6226817262287,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2014",
+    "value": 25.8132675090419,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2013",
+    "value": 24.1531288845084,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2012",
+    "value": 24.2659773507632,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2011",
+    "value": 24.5065191885483,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2010",
+    "value": 23.7119126900355,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2009",
+    "value": 22.25957486397,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2008",
+    "value": 24.3155822554726,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2007",
+    "value": 22.422939278529,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2006",
+    "value": 22.7530814100902,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2025",
+    "value": 21.9594574988538,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2024",
+    "value": 22.5572512872385,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2023",
+    "value": 24.0937583898893,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2022",
+    "value": 25.9624438396638,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2021",
+    "value": 23.3568690771039,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2020",
+    "value": 21.5120069019708,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2019",
+    "value": 23.2353115777678,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2018",
+    "value": 23.6862252235906,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2017",
+    "value": 23.624101204276,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2016",
+    "value": 24.0076023041992,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2015",
+    "value": 24.8970515198959,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2014",
+    "value": 27.1288836396189,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2013",
+    "value": 29.1379467288349,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2012",
+    "value": 30.1215368230456,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2011",
+    "value": 30.54812597421,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2010",
+    "value": 29.5235517709565,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2009",
+    "value": 28.0412153272481,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2008",
+    "value": 31.44941852471,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2007",
+    "value": 28.9083416057516,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2006",
+    "value": 27.1847312495356,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2025",
+    "value": 24.0232052689053,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2024",
+    "value": 25.5035682450148,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2023",
+    "value": 28.1932800305474,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2022",
+    "value": 30.890102398727,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2021",
+    "value": 30.8205598235418,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2020",
+    "value": 27.7974533640579,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2019",
+    "value": 27.0679926930773,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2018",
+    "value": 29.1851848904908,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2017",
+    "value": 29.0347245862534,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2016",
+    "value": 28.3385128402288,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2015",
+    "value": 27.9632974104138,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2014",
+    "value": 28.1981753928692,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2013",
+    "value": 27.7513691316392,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2012",
+    "value": 26.6835564000517,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2011",
+    "value": 26.8475365830986,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2010",
+    "value": 24.5086143505767,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2009",
+    "value": 24.0534082630626,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2008",
+    "value": 26.2111946844741,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2007",
+    "value": 26.4310925169888,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NV.IND.TOTL.ZS",
+      "value": "Industry (including construction), value added (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2006",
+    "value": 26.0949736856779,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  }
+]

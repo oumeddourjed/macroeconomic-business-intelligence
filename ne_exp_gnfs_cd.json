@@ -1,0 +1,3202 @@
+[
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2025",
+    "value": 4108470555117.51,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2024",
+    "value": 3828873971971.62,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2023",
+    "value": 3544871083631.02,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2022",
+    "value": 3705070541732.88,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2021",
+    "value": 3537510275663.96,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2020",
+    "value": 2739785089628.44,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2019",
+    "value": 2641188436776.47,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2018",
+    "value": 2655609176087.45,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2017",
+    "value": 2424216052098.35,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2016",
+    "value": 2199974853570.14,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2015",
+    "value": 2362097053274.6,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2014",
+    "value": 2462825804851.16,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2013",
+    "value": 2354264539609.2,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2012",
+    "value": 2175069254663.85,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2011",
+    "value": 2006308960976.47,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2010",
+    "value": 1654823329663.86,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2009",
+    "value": 1262664161019.72,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2008",
+    "value": 1497868782939.59,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2007",
+    "value": 1258056795940.68,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2006",
+    "value": 991731387760.501,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2025",
+    "value": 2042329262308.23,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2024",
+    "value": 1941431210621.87,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2023",
+    "value": 1960255682615.72,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2022",
+    "value": 1916859170749.03,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2021",
+    "value": 1851846071996.09,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2020",
+    "value": 1541867660412.46,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2019",
+    "value": 1676629137011.76,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2018",
+    "value": 1723433049609.41,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2017",
+    "value": 1589089750187.06,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2016",
+    "value": 1472560807845.53,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2015",
+    "value": 1458592274325,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2014",
+    "value": 1653100023449.01,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2013",
+    "value": 1586778324179.22,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2012",
+    "value": 1535179851348.05,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2011",
+    "value": 1592275709231.52,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2010",
+    "value": 1369340699300,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2009",
+    "value": 1233301486982.42,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2008",
+    "value": 1559414079161.72,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2007",
+    "value": 1415809341318.83,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2006",
+    "value": 1187129764083.53,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2025",
+    "value": 48321061532.7539,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2024",
+    "value": 53466882956.8478,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2023",
+    "value": 58981242697.4026,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2022",
+    "value": 69460098852.0897,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2021",
+    "value": 43660727771.3446,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2020",
+    "value": 25613416650.3651,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2019",
+    "value": 39481135535.1468,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2018",
+    "value": 45570702426.4208,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2017",
+    "value": 38609773040.5942,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2016",
+    "value": 33417246978.2851,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2015",
+    "value": 38489004322.7411,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2014",
+    "value": 65994736570.1917,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2013",
+    "value": 70746581763.019,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2012",
+    "value": 78098361757.7117,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2011",
+    "value": 78573489718.6418,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2010",
+    "value": 62203842893.358,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2009",
+    "value": 48982402223.6056,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2008",
+    "value": 82340143196.0212,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2007",
+    "value": 63718503039.2943,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2006",
+    "value": 56328445411.2984,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2025",
+    "value": 72393571621.6233,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2024",
+    "value": 63713393301.1736,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2023",
+    "value": 75645996851.8977,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2022",
+    "value": 71927051671.7325,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2021",
+    "value": 44850223072.0204,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2020",
+    "value": 47872738615.0967,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2019",
+    "value": 53041002277.9043,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2018",
+    "value": 47225661226.7867,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2017",
+    "value": 37289402173.913,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2016",
+    "value": 34392638036.8098,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2015",
+    "value": 43423180592.9919,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2014",
+    "value": 43529411764.7059,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2013",
+    "value": 49085271317.8295,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2012",
+    "value": 45766666666.6667,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2011",
+    "value": 48537005163.5112,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2010",
+    "value": 46751361161.5245,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2009",
+    "value": 47205081669.6915,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2008",
+    "value": 53800000000,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2007",
+    "value": 39457092819.6147,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2006",
+    "value": 32173913043.4783,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2025",
+    "value": 698476476631.372,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2024",
+    "value": 639462804274.219,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2023",
+    "value": 612433794394.128,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2022",
+    "value": 574783432054.477,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2021",
+    "value": 493273673720.922,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2020",
+    "value": 393139331915.954,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2019",
+    "value": 486670273121.568,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2018",
+    "value": 499282766700.392,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2017",
+    "value": 461297400643.53,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2016",
+    "value": 417367780824.515,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2015",
+    "value": 401637009328.906,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2014",
+    "value": 458508132691.763,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2013",
+    "value": 446190552100.786,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2012",
+    "value": 416597866010.156,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2011",
+    "value": 437172778239.3,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2010",
+    "value": 368818353816.667,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2009",
+    "value": 343996583489.453,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2008",
+    "value": 417991645729.687,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2007",
+    "value": 382818371650.197,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2006",
+    "value": 317776995049.411,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2025",
+    "value": 1124107902931.06,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2024",
+    "value": 1071066237472.11,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2023",
+    "value": 1053069574154.53,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2022",
+    "value": 1023340977697.09,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2021",
+    "value": 928139254791.07,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2020",
+    "value": 756174143647.162,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2019",
+    "value": 895514342479.214,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2018",
+    "value": 915638789626.901,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2017",
+    "value": 836510836277.649,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2016",
+    "value": 778134181664.243,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2015",
+    "value": 774108364253.242,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2014",
+    "value": 879595852391.448,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2013",
+    "value": 861474336499.179,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2012",
+    "value": 814445012227.5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2011",
+    "value": 847885600684.827,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2010",
+    "value": 736352883613.335,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2009",
+    "value": 698805241356.796,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2008",
+    "value": 854598937578.437,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2007",
+    "value": 766429838941.689,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2006",
+    "value": 670507475708.117,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2025",
+    "value": 822290762950.038,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2024",
+    "value": 770685525117.266,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2023",
+    "value": 772202263040.014,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2022",
+    "value": 738509644128.602,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2021",
+    "value": 679294123497.663,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2020",
+    "value": 547940256804.982,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2019",
+    "value": 625065757185.881,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2018",
+    "value": 646909638534.745,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2017",
+    "value": 593973032350.354,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2016",
+    "value": 543464412394.32,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2015",
+    "value": 537833599948.242,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2014",
+    "value": 622037943985.684,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2013",
+    "value": 606723898231.296,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2012",
+    "value": 587109493950.117,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2011",
+    "value": 612801201125.488,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2010",
+    "value": 534489188500.001,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2009",
+    "value": 492210347985.156,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2008",
+    "value": 646508511780.156,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2007",
+    "value": 605527905412.943,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2006",
+    "value": 510265819331.293,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2025",
+    "value": 76541039367.7208,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2024",
+    "value": 67454245753.4821,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2023",
+    "value": 61945010973.2121,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2022",
+    "value": 58681916332.2068,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2021",
+    "value": 47060549921.4328,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2020",
+    "value": 37369771251.448,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2019",
+    "value": 43952860516.0238,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2018",
+    "value": 43077520359.3568,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2017",
+    "value": 38651885813.4308,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2016",
+    "value": 34291493550.4303,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2015",
+    "value": 33119569273.8522,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2014",
+    "value": 35897680523.6335,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2013",
+    "value": 35014914037.2784,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2012",
+    "value": 34323797625.1804,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2011",
+    "value": 35175698017.5837,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2010",
+    "value": 30046721232.9862,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2009",
+    "value": 26014198657.0851,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2008",
+    "value": 33064161825.4718,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2007",
+    "value": 27325793519.3796,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2006",
+    "value": 22483592810.1639,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2025",
+    "value": 26826069545.4849,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2024",
+    "value": 25706930119.5514,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2023",
+    "value": 25567813964.9285,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2022",
+    "value": 23060703698.9303,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2021",
+    "value": 19667292546.3067,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2020",
+    "value": 16143392839.7452,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2019",
+    "value": 19255781270.1806,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2018",
+    "value": 19416275921.684,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2017",
+    "value": 17590956528.9273,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2016",
+    "value": 16987820950.6092,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2015",
+    "value": 17579251895.7497,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2014",
+    "value": 21590469318.3324,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2013",
+    "value": 21854753431.1837,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2012",
+    "value": 21722011893.2679,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2011",
+    "value": 22163031092.1499,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2010",
+    "value": 22160316333.6594,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2009",
+    "value": 19572383403.3808,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2008",
+    "value": 24965547802.1202,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2007",
+    "value": 19877270832.9756,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2006",
+    "value": 15823068687.6655,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2025",
+    "value": 396923725496.326,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2024",
+    "value": 374686274269.711,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2023",
+    "value": 364211599327.44,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2022",
+    "value": 353224790396.438,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2021",
+    "value": 294429020560.408,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2020",
+    "value": 210844790111.584,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2019",
+    "value": 256263371549.216,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2018",
+    "value": 250128750717.116,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2017",
+    "value": 229267970164.465,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2016",
+    "value": 205793476583,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2015",
+    "value": 218795091045.655,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2014",
+    "value": 243287863472.577,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2013",
+    "value": 234800269885.826,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2012",
+    "value": 221029283948.06,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2011",
+    "value": 198303837476.231,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2010",
+    "value": 168951184649.955,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2009",
+    "value": 155351324872.9,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2008",
+    "value": 185490178806.044,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2007",
+    "value": 152035619691.296,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NE.EXP.GNFS.CD",
+      "value": "Exports of goods and services (current US$)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2006",
+    "value": 126908581381.397,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  }
+]

@@ -1,0 +1,3202 @@
+[
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2025",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2024",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2023",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2022",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2021",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2020",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2019",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2018",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2017",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2016",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2015",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2014",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2013",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2012",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2011",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2010",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2009",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2008",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2007",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2006",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2025",
+    "value": 3.59063285117516,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2024",
+    "value": -0.560586423345441,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2023",
+    "value": -1.40306119009635,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2022",
+    "value": 7.56425452215119,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2021",
+    "value": 9.33000033424265,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2020",
+    "value": -8.13889426710104,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2019",
+    "value": 3.46925191936447,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2018",
+    "value": 5.02096268968633,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2017",
+    "value": 4.13721445485855,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2016",
+    "value": 3.74204682596707,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2015",
+    "value": 5.32712330731107,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2014",
+    "value": 3.46691721410298,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2013",
+    "value": 1.7822973412281,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2012",
+    "value": -0.416914881938752,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2011",
+    "value": 6.67090188059049,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2010",
+    "value": 12.4767765585892,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2009",
+    "value": -10.0642682882484,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2008",
+    "value": 1.67276555592524,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2007",
+    "value": 5.95402921770906,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2006",
+    "value": 10.6480769634282,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2025",
+    "value": 17.3243249236869,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2024",
+    "value": 11.9000000023766,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2023",
+    "value": 16.0999999980411,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2022",
+    "value": -0.199999997586986,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2021",
+    "value": -4.50000000128024,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2020",
+    "value": -16.0000000003585,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2019",
+    "value": -7.10000000008326,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2018",
+    "value": -3.99999999808183,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2017",
+    "value": -7.3000000023264,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2016",
+    "value": -2.99999999953286,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2015",
+    "value": 6.89999999845965,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2014",
+    "value": 8.30000000373161,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2013",
+    "value": 9.79999999822769,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2012",
+    "value": 13.5000000014776,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2011",
+    "value": -5,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2010",
+    "value": 5.29999999649408,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2009",
+    "value": 10.600000003086,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2008",
+    "value": 14.6999999971446,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2007",
+    "value": 10.7000000031609,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2006",
+    "value": -2.00000000413975,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2025",
+    "value": 29.1563268607524,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2024",
+    "value": 4.65937230060467,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2023",
+    "value": 1.12392266480316,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2022",
+    "value": 24.2937853148238,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2021",
+    "value": 0.468904238277503,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2020",
+    "value": -18.7243004675733,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2019",
+    "value": -8.58164481435463,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2018",
+    "value": 7.24680432528852,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2017",
+    "value": 52.5080306432187,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2016",
+    "value": -2.22275912024527,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2015",
+    "value": 0.951219511963217,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2014",
+    "value": 0.0976562450457124,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2013",
+    "value": 0.589390967934975,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2012",
+    "value": 10.8002832765353,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2011",
+    "value": 8.40690979262995,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2010",
+    "value": -3.15985130402073,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2009",
+    "value": -17.8876678832633,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2008",
+    "value": 26.2914417916186,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2007",
+    "value": 28.8036410833306,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2006",
+    "value": 21.7735550324485,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2025",
+    "value": 6.2372739896537,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2024",
+    "value": 2.94774111035944,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2023",
+    "value": -0.0328269427749888,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2022",
+    "value": 7.73164077664741,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2021",
+    "value": 14.9811359981411,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2020",
+    "value": -15.1484806898574,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2019",
+    "value": 1.31842136389324,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2018",
+    "value": 3.88842619772538,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2017",
+    "value": 6.69574312493262,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2016",
+    "value": 2.64574473811703,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2015",
+    "value": 5.0920222261333,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2014",
+    "value": 6.80254298162582,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2013",
+    "value": -0.278827518568974,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2012",
+    "value": -5.8645777863204,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2011",
+    "value": -0.591695588437986,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2010",
+    "value": 6.19821102458593,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2009",
+    "value": -18.3022841846371,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2008",
+    "value": -5.50777709013309,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2007",
+    "value": 8.23882903616735,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2006",
+    "value": 8.21284518463487,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2025",
+    "value": 2.87371397570561,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2024",
+    "value": -1.20983523297745,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2023",
+    "value": -0.267091161751239,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2022",
+    "value": 9.04656244021575,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2021",
+    "value": 8.26365391965132,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2020",
+    "value": -12.2379249320294,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2019",
+    "value": 1.93612581644666,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2018",
+    "value": 3.16058294939539,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2017",
+    "value": 4.45376285349295,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2016",
+    "value": 3.80056393340557,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2015",
+    "value": 5.81940816310831,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2014",
+    "value": 4.26436616934076,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2013",
+    "value": 2.74594428645294,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2012",
+    "value": 0.330961831986826,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2011",
+    "value": 5.86990348384298,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2010",
+    "value": 8.60215855472046,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2009",
+    "value": -8.92941837508975,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2008",
+    "value": 1.26447587570355,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2007",
+    "value": 5.47333128938581,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2006",
+    "value": 5.76957816596064,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2025",
+    "value": 3.63925714972186,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2024",
+    "value": -1.02685993546901,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2023",
+    "value": -1.87458176502778,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2022",
+    "value": 12.8807757054004,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2021",
+    "value": 15.9513155276099,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2020",
+    "value": -12.4805686437407,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2019",
+    "value": -1.12535620147121,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2018",
+    "value": 2.96301421719517,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2017",
+    "value": 5.81635424487101,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2016",
+    "value": 3.92603643168576,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2015",
+    "value": 6.32357907628361,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2014",
+    "value": 3.61331845119837,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2013",
+    "value": -2.69533401447968,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2012",
+    "value": -8.16061116786109,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2011",
+    "value": 0.152690285823368,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2010",
+    "value": 11.9828000838619,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2009",
+    "value": -13.3846660554215,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2008",
+    "value": -4.11531529070905,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2007",
+    "value": 5.35165768957549,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2006",
+    "value": 8.09024513457095,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2025",
+    "value": 12.7217764509547,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2024",
+    "value": 11.6283744428687,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2023",
+    "value": 9.48133053308658,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2022",
+    "value": 8.82895774990008,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2021",
+    "value": 10.4037713520471,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2020",
+    "value": -11.8873125836084,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2019",
+    "value": 2.13005512901385,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2018",
+    "value": 4.79939689865429,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2017",
+    "value": 4.64920794725097,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2016",
+    "value": 14.8392910011174,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2015",
+    "value": 1.33090025895895,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2014",
+    "value": 3.82857346179473,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2013",
+    "value": -0.0714290932147321,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2012",
+    "value": 3.349624738415,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2011",
+    "value": 9.07517862117196,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2010",
+    "value": 7.82803431803896,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2009",
+    "value": -8.36413108353179,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2008",
+    "value": 13.8479987089416,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2007",
+    "value": 15.0170539103923,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2006",
+    "value": 8.24006262889677,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2025",
+    "value": 10.0892258287433,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2024",
+    "value": 3.77987301989073,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2023",
+    "value": 5.08245411827291,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2022",
+    "value": 11.5655678923811,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2021",
+    "value": 10.8798771626772,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2020",
+    "value": -16.5537912414771,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2019",
+    "value": -8.38853022553869,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2018",
+    "value": 2.49205121594913,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2017",
+    "value": 4.15053811558856,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2016",
+    "value": 1.88993251869414,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2015",
+    "value": -2.2463897307898,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2014",
+    "value": 1.1496325684144,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2013",
+    "value": -1.70610653195072,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2012",
+    "value": 4.63207678397552,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2011",
+    "value": -1.06199967887699,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2010",
+    "value": 45.8087759491887,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2009",
+    "value": -8.19998595925988,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2008",
+    "value": 5.39994267533426,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2007",
+    "value": 9.59955118072813,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2006",
+    "value": 7.59663743983174,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2025",
+    "value": 4.93432527820291,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2024",
+    "value": -4.39654039521656,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2023",
+    "value": 12.0500498032488,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2022",
+    "value": 8.2541011308704,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2021",
+    "value": 2.13627596855648,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2020",
+    "value": 6.84269637741485,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2019",
+    "value": -5.35535516788532,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2018",
+    "value": -5.91113013648177,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2017",
+    "value": 10.6865411580672,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2016",
+    "value": 2.92381803269357,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2015",
+    "value": 2.13366114808716,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2014",
+    "value": -0.00564388784069081,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2013",
+    "value": 10.4762446075252,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2012",
+    "value": 0.34021920892539,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2011",
+    "value": 14.5166652767738,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2010",
+    "value": 19.3374589872977,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2009",
+    "value": -14.3754552538762,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2008",
+    "value": -2.93449793534359,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2007",
+    "value": 9.69959393151554,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NE.IMP.GNFS.KD.ZG",
+      "value": "Imports of goods and services (annual % growth)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2006",
+    "value": 7.18237851185614,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  }
+]

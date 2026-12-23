@@ -1,0 +1,3202 @@
+[
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2025",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2024",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2023",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2022",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2021",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2020",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2019",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2018",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2017",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2016",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2015",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2014",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2013",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2012",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2011",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2010",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2009",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2008",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2007",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2006",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2025",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2024",
+    "value": -1.68030732483709,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2023",
+    "value": -1.98906930280069,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2022",
+    "value": -2.5662569966837,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2021",
+    "value": -3.52007147628953,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2020",
+    "value": -3.65593267492002,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2019",
+    "value": 0.766521168807671,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2018",
+    "value": 1.11091050456752,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2017",
+    "value": 0.636282630936273,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2016",
+    "value": 0.736915570494584,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2015",
+    "value": 0.679066934885634,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2014",
+    "value": 0.684275600022785,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2013",
+    "value": 0.204327258519159,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2012",
+    "value": 0.0930239204366837,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2011",
+    "value": -0.370780258545056,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2010",
+    "value": -3.20048484663093,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2009",
+    "value": -2.0714764010794,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2008",
+    "value": -0.295564790211951,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2007",
+    "value": -0.16886815460503,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2006",
+    "value": -1.17382057390631,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2025",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2024",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2023",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2022",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2021",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2020",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2019",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2018",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2017",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2016",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2015",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2014",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2013",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2012",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2011",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2010",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2009",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2008",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2007",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2006",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2025",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2024",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2023",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2022",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2021",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2020",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2019",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2018",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2017",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2016",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2015",
+    "value": -10.7275665943778,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2014",
+    "value": -11.0277183098592,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2013",
+    "value": -12.6356159965599,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2012",
+    "value": -10.0051949602914,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2011",
+    "value": -10.0824593392167,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2010",
+    "value": -7.73391347588264,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2009",
+    "value": -6.56296296296296,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2008",
+    "value": -6.36079061976549,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2007",
+    "value": -4.55796186895811,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2006",
+    "value": -7.1684960336733,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2025",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2024",
+    "value": -3.16402501364209,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2023",
+    "value": -2.26104164816683,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2022",
+    "value": -3.16608557683432,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2021",
+    "value": -6.65809235969353,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2020",
+    "value": -9.70781446209487,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2019",
+    "value": -2.76690781759737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2018",
+    "value": -2.53976817160449,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2017",
+    "value": -3.0440401222539,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2016",
+    "value": -4.04179285767079,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2015",
+    "value": -3.668251293335,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2014",
+    "value": -4.72159846152217,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2013",
+    "value": -6.17616891499261,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2012",
+    "value": -9.54415404396292,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2011",
+    "value": -3.32603467797023,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2010",
+    "value": -4.62203324529195,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2009",
+    "value": -8.20072880455549,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2008",
+    "value": -2.0459677535346,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2007",
+    "value": 3.5003772478263,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2006",
+    "value": 3.08713839932496,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2025",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2024",
+    "value": -5.23749461411331,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2023",
+    "value": -5.0315801130109,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2022",
+    "value": -4.70032899808636,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2021",
+    "value": -6.54907895902013,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2020",
+    "value": -8.76625917136189,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2019",
+    "value": -2.28934891556096,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2018",
+    "value": -2.39420440876454,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2017",
+    "value": -3.42402442225258,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2016",
+    "value": -3.86604793076428,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2015",
+    "value": -3.87230571650352,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2014",
+    "value": -4.30981907646774,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2013",
+    "value": -4.54786773836928,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2012",
+    "value": -4.94601627257407,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2011",
+    "value": -5.23260432092581,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2010",
+    "value": -7.04496539233419,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2009",
+    "value": -7.0447240428213,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2008",
+    "value": -2.9929300994367,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2007",
+    "value": -2.56265067073683,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2006",
+    "value": -2.43658142963503,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2025",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2024",
+    "value": -3.43909750234238,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2023",
+    "value": -7.42365725002011,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2022",
+    "value": -7.98754759962176,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2021",
+    "value": -8.65353376599736,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2020",
+    "value": -9.24532334170793,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2019",
+    "value": -1.55171637768624,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2018",
+    "value": -2.37874466093101,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2017",
+    "value": -2.65154403027126,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2016",
+    "value": -2.56449706300829,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2015",
+    "value": -2.79069454246877,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2014",
+    "value": -2.9923514126147,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2013",
+    "value": -2.92815338088439,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2012",
+    "value": -3.26621648559295,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2011",
+    "value": -3.24485498703904,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2010",
+    "value": -3.70890302987488,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2009",
+    "value": -4.85806891303036,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2008",
+    "value": -2.45911891985417,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2007",
+    "value": -1.28968446665551,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2006",
+    "value": -2.69452943403663,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2025",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2024",
+    "value": -3.95635767290219,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2023",
+    "value": -4.35528687460668,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2022",
+    "value": -5.20810961337784,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2021",
+    "value": -5.97683229119353,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2020",
+    "value": -7.14709365752452,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2019",
+    "value": -3.65939358108653,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2018",
+    "value": -3.45978747311203,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2017",
+    "value": -3.13500180851877,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2016",
+    "value": -3.84718983028543,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2015",
+    "value": 0.883861707288342,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2014",
+    "value": -4.48013338605667,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2013",
+    "value": -4.69644517675516,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2012",
+    "value": -6.59493456644955,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2011",
+    "value": -6.07615405289125,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2010",
+    "value": -3.72314519933894,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2009",
+    "value": -1.61923002622133,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2008",
+    "value": 0.615390437500534,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2007",
+    "value": -0.11433719546426,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2006",
+    "value": -1.76240119496295,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2025",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2024",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2023",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2022",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2021",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2020",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2019",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2018",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2017",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2016",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2015",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2014",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2013",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2012",
+    "value": -4.81843906175359,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2011",
+    "value": -3.66229157810212,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2010",
+    "value": -1.30973368370442,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2009",
+    "value": -1.47313096057753,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2008",
+    "value": -0.613498042450953,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2007",
+    "value": -1.99079505459796,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2006",
+    "value": -2.44119922546016,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2025",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2024",
+    "value": -3.16228908448439,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2023",
+    "value": -2.16757579367707,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2022",
+    "value": -2.95717737537508,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2021",
+    "value": -1.26647365629945,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2020",
+    "value": -4.46634618652819,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2019",
+    "value": -3.92445523823865,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2018",
+    "value": -2.20511093526739,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2017",
+    "value": -2.60245067681052,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2016",
+    "value": -0.974999415026735,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2015",
+    "value": 0.376091561208709,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2014",
+    "value": 0.269361188352854,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2013",
+    "value": 0.279509002150069,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2012",
+    "value": -0.127730797432328,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2011",
+    "value": -0.726181221783564,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2010",
+    "value": -2.73706177865043,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2009",
+    "value": -5.0696117044268,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2008",
+    "value": -1.82099814733587,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2007",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "GC.NLD.TOTL.GD.ZS",
+      "value": "Net lending (+) / net borrowing (-) (% of GDP)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2006",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  }
+]

@@ -1,0 +1,3202 @@
+[
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2025",
+    "value": 61.572,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2024",
+    "value": 61.931,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2023",
+    "value": 62.756,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2022",
+    "value": 62.523,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2021",
+    "value": 64.056,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2020",
+    "value": 62.435,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2019",
+    "value": 64.307,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2018",
+    "value": 64.887,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2017",
+    "value": 65.295,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2016",
+    "value": 65.739,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2015",
+    "value": 66.078,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2014",
+    "value": 66.425,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2013",
+    "value": 66.751,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2012",
+    "value": 67.185,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2011",
+    "value": 67.636,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2010",
+    "value": 67.746,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2009",
+    "value": 67.929,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2008",
+    "value": 68.337,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2007",
+    "value": 68.824,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2006",
+    "value": 69.079,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2025",
+    "value": 58.323,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2024",
+    "value": 58.849,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2023",
+    "value": 59.175,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2022",
+    "value": 58.926,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2021",
+    "value": 58.224,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2020",
+    "value": 58.131,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2019",
+    "value": 59.368,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2018",
+    "value": 58.8,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2017",
+    "value": 58.366,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2016",
+    "value": 57.932,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2015",
+    "value": 57.442,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2014",
+    "value": 57.371,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2013",
+    "value": 57.074,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2012",
+    "value": 56.737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2011",
+    "value": 56.282,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2010",
+    "value": 55.134,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2009",
+    "value": 54.545,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2008",
+    "value": 54.651,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2007",
+    "value": 53.907,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DE",
+      "value": "Germany"
+    },
+    "countryiso3code": "DEU",
+    "date": "2006",
+    "value": 52.934,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2025",
+    "value": 36.039,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2024",
+    "value": 36.363,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2023",
+    "value": 36.673,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2022",
+    "value": 36.62,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2021",
+    "value": 33.177,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2020",
+    "value": 32.686,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2019",
+    "value": 37.011,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2018",
+    "value": 37.16,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2017",
+    "value": 37.246,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2016",
+    "value": 38.015,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2015",
+    "value": 37.701,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2014",
+    "value": 38.255,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2013",
+    "value": 38.663,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2012",
+    "value": 38.38,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2011",
+    "value": 39.006,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2010",
+    "value": 39.174,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2009",
+    "value": 38.779,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2008",
+    "value": 38.26,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2007",
+    "value": 37.223,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "DZ",
+      "value": "Algeria"
+    },
+    "countryiso3code": "DZA",
+    "date": "2006",
+    "value": 37.94,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2025",
+    "value": 41.546,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2024",
+    "value": 41.556,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2023",
+    "value": 41.653,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2022",
+    "value": 40.033,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2021",
+    "value": 39.788,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2020",
+    "value": 38.297,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2019",
+    "value": 38.885,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2018",
+    "value": 39.032,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2017",
+    "value": 39.661,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2016",
+    "value": 40.825,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2015",
+    "value": 40.846,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2014",
+    "value": 41.811,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2013",
+    "value": 42.065,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2012",
+    "value": 42.385,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2011",
+    "value": 43.005,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2010",
+    "value": 45.045,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2009",
+    "value": 43.549,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2008",
+    "value": 43.501,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2007",
+    "value": 43.712,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "EG",
+      "value": "Egypt, Arab Rep."
+    },
+    "countryiso3code": "EGY",
+    "date": "2006",
+    "value": 42.043,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2025",
+    "value": 51.453,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2024",
+    "value": 51.249,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2023",
+    "value": 50.574,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2022",
+    "value": 50.068,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2021",
+    "value": 48.73,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2020",
+    "value": 47.641,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2019",
+    "value": 49.499,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2018",
+    "value": 48.842,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2017",
+    "value": 48.049,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2016",
+    "value": 46.873,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2015",
+    "value": 45.693,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2014",
+    "value": 44.378,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2013",
+    "value": 43.701,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2012",
+    "value": 44.678,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2011",
+    "value": 46.673,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2010",
+    "value": 47.569,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2009",
+    "value": 48.67,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2008",
+    "value": 52.435,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2007",
+    "value": 53.533,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ES",
+      "value": "Spain"
+    },
+    "countryiso3code": "ESP",
+    "date": "2006",
+    "value": 52.947,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2025",
+    "value": 51.172,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2024",
+    "value": 51.544,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2023",
+    "value": 51.835,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2022",
+    "value": 51.758,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2021",
+    "value": 51.179,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2020",
+    "value": 49.925,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2019",
+    "value": 50.316,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2018",
+    "value": 50.313,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2017",
+    "value": 50.059,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2016",
+    "value": 49.828,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2015",
+    "value": 49.862,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2014",
+    "value": 50.035,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2013",
+    "value": 50.692,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2012",
+    "value": 50.693,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2011",
+    "value": 50.85,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2010",
+    "value": 51,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2009",
+    "value": 51.173,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2008",
+    "value": 51.986,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2007",
+    "value": 51.574,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "FR",
+      "value": "France"
+    },
+    "countryiso3code": "FRA",
+    "date": "2006",
+    "value": 50.978,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2025",
+    "value": 46.151,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2024",
+    "value": 46.365,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2023",
+    "value": 46.002,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2022",
+    "value": 45.078,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2021",
+    "value": 43.842,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2020",
+    "value": 43.785,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2019",
+    "value": 44.688,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2018",
+    "value": 44.392,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2017",
+    "value": 43.952,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2016",
+    "value": 43.418,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2015",
+    "value": 42.837,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2014",
+    "value": 42.551,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2013",
+    "value": 42.603,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2012",
+    "value": 43.608,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2011",
+    "value": 43.879,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2010",
+    "value": 43.981,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2009",
+    "value": 44.542,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2008",
+    "value": 45.632,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2007",
+    "value": 45.627,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "IT",
+      "value": "Italy"
+    },
+    "countryiso3code": "ITA",
+    "date": "2006",
+    "value": 45.568,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2025",
+    "value": 39.987,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2024",
+    "value": 40.111,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2023",
+    "value": 40.29,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2022",
+    "value": 40.13,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2021",
+    "value": 40.52,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2020",
+    "value": 39.556,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2019",
+    "value": 41.918,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2018",
+    "value": 41.581,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2017",
+    "value": 41.305,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2016",
+    "value": 42.221,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2015",
+    "value": 42.979,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2014",
+    "value": 43.398,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2013",
+    "value": 43.851,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2012",
+    "value": 44.058,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2011",
+    "value": 44.78,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2010",
+    "value": 45.1,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2009",
+    "value": 45.611,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2008",
+    "value": 45.749,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2007",
+    "value": 45.769,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "MA",
+      "value": "Morocco"
+    },
+    "countryiso3code": "MAR",
+    "date": "2006",
+    "value": 45.728,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2025",
+    "value": 38.388,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2024",
+    "value": 38.508,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2023",
+    "value": 38.865,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2022",
+    "value": 39.304,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2021",
+    "value": 37.706,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2020",
+    "value": 37.474,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2019",
+    "value": 41.158,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2018",
+    "value": 41.095,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2017",
+    "value": 40.208,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2016",
+    "value": 40.296,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2015",
+    "value": 40.296,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2014",
+    "value": 40.824,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2013",
+    "value": 40.163,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2012",
+    "value": 39.744,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2011",
+    "value": 38.899,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2010",
+    "value": 41.237,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2009",
+    "value": 40.892,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2008",
+    "value": 41.002,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2007",
+    "value": 40.868,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TN",
+      "value": "Tunisia"
+    },
+    "countryiso3code": "TUN",
+    "date": "2006",
+    "value": 40.671,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2025",
+    "value": 49.746,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2024",
+    "value": 49.43,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2023",
+    "value": 48.308,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2022",
+    "value": 47.503,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2021",
+    "value": 45.212,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2020",
+    "value": 42.848,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2019",
+    "value": 45.681,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2018",
+    "value": 47.382,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2017",
+    "value": 47.063,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2016",
+    "value": 46.333,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2015",
+    "value": 46.014,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2014",
+    "value": 45.511,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2013",
+    "value": 45.902,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2012",
+    "value": 45.357,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2011",
+    "value": 44.983,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2010",
+    "value": 43.007,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2009",
+    "value": 41.164,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2008",
+    "value": 41.745,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2007",
+    "value": 41.475,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.EMP.TOTL.SP.ZS",
+      "value": "Employment to population ratio, 15+, total (%) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "TR",
+      "value": "Turkiye"
+    },
+    "countryiso3code": "TUR",
+    "date": "2006",
+    "value": 41.54,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  }
+]
